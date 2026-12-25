@@ -72,9 +72,11 @@ function ProjectCard({ project }: ProjectCardProps) {
                     <button className="card__button" onClick={handleSourceCode}>
                         Detalhes
                     </button>
+                    {/* Botão oculto temporariamente
                     <button className="card__button secondary" onClick={handleLiveDemo}>
                         Visualizar
                     </button>
+                    */}
                 </div>
             </div>
         </div>

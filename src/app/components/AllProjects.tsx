@@ -264,12 +264,14 @@ export default function AllProjects() {
                                     ><span>{project.isPublic ? 'Github' : 'Privado'}</span>
                                     </button> */}
 
+                                    {/* Botão oculto temporariamente
                                     <button 
                                         className="card__button secondary" 
                                         onClick={() => handleLiveDemo(project)}
                                     >
                                         Visualizar
                                     </button>
+                                    */}
                                 </div>
                                 
                                 <p className="project-footer">
