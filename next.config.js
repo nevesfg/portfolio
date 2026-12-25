@@ -3,7 +3,7 @@ const nextConfig = {
     // Modo standalone para Docker - gera bundle otimizado
     output: "standalone",
 
-    allowedDevOrigins: ["192.168.0.111"],
+    allowedDevOrigins: ["192.168.0.97", "192.168.0.111"],
 
     images: {
         domains: ["via.placeholder.com"],
